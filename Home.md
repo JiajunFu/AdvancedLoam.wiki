@@ -60,7 +60,7 @@ This is the wiki of Advanced LOAM
   - RANSAC
   - Motion-Based
   - 几何约束
-- 深度学习
+- [深度学习](https://github.com/JiajunFu/AdvancedLoam/wiki/%E7%A7%BB%E5%8A%A8%E6%80%A7%E6%A3%80%E6%B5%8B%E7%9A%84%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95)
 
 ## 基于PointYOLO/PointR-CNN的方法
 ![pointrcnn](https://github.com/JiajunFu/AdvancedLoam/blob/master/doc/img/pointrcnn.png)
