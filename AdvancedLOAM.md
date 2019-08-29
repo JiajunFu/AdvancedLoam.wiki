@@ -3,6 +3,7 @@ This is the wiki of Advanced LOAM
 # 程序框架
 - Frame
   - 包含ID，时间戳，位姿，相机，图像，点云这几个量
+  - KeyFrame
 - Image
   - ImageFeatureExtract
   - Camera
