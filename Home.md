@@ -1,0 +1,69 @@
+This is the wiki of Advanced LOAM
+思路：设计出一种模块化的结构，最大程度实现代码复用和多方案切换
+# 程序框架
+- Frame
+  - 包含ID，时间戳，位姿，相机，图像，点云这几个量
+- Image
+  - ImageFeatureExtract
+  - Camera
+- PointCloud
+  - PointCloudHandler
+  - IsGround
+  - PointSeg
+  - PointsFeatureExtract
+- ImagePointsProj
+  - 标定
+- Config
+- MotionSeg
+  - ImageBased
+  - PointBased
+- IMU
+- main
+## 文件夹
+1. bin用来存放可执行的二进制文件
+2. include存放头文件
+3. src存放源代码
+4. test存放测试用代码
+5. config存放配置好的库文件
+6. lib存放编译好的库文件
+7. cmake_modules第三方库的cmake文件，在使用g2o时用到
+
+
+
+# 三种方案
+## 激光雷达与IMU融合
+
+
+
+区分地面
+
+- 传统方法
+  - 基于直线拟合的方法
+  - 基于平面拟合的方法
+  - 栅格高度图的方法
+
+- 深度学习方法
+  - SqueezeSeg
+
+分割
+
+- 传统方法
+  - 基于边缘
+  - 基于区域
+  - 基于属性
+  - 基于图优化
+- 深度学习
+
+移动性检测：
+
+- 传统方法
+  - RANSAC
+  - Motion-Based
+  - 几何约束
+- 深度学习
+
+## 基于PointYOLO/PointR-CNN的方法
+
+
+## 视觉与激光雷达的融合
+![pointimage](https://imgsa.baidu.com/forum/pic/item/05d1cf1b9d16fdfa0da1cfddbb8f8c5495ee7bf6.jpg)
