@@ -32,7 +32,7 @@ This is the wiki of Advanced LOAM
 
 # 三种方案
 ## 激光雷达与IMU融合
-
+![lidarimu](https://github.com/JiajunFu/AdvancedLoam/blob/master/doc/img/lidarimu.png)
 
 
 区分地面
@@ -63,7 +63,7 @@ This is the wiki of Advanced LOAM
 - 深度学习
 
 ## 基于PointYOLO/PointR-CNN的方法
-
+![pointrcnn](https://github.com/JiajunFu/AdvancedLoam/blob/master/doc/img/pointrcnn.png)
 
 ## 视觉与激光雷达的融合
 ![pointimage](https://imgsa.baidu.com/forum/pic/item/05d1cf1b9d16fdfa0da1cfddbb8f8c5495ee7bf6.jpg)
