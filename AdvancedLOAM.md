@@ -19,7 +19,8 @@ This is the wiki of Advanced LOAM
   - ImageBased
   - PointBased
 - IMU
-- main
+- 后端优化
+- 主逻辑
 ## 文件夹
 1. bin用来存放可执行的二进制文件
 2. include存放头文件
