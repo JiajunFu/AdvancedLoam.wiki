@@ -28,7 +28,7 @@ This is the wiki of Advanced LOAM
 2. include存放头文件
 3. src存放源代码
 4. test存放测试用代码
-5. config存放配置好的库文件
+5. config存放配置
 6. lib存放编译好的库文件
 7. cmake_modules第三方库的cmake文件，在使用g2o时用到
 
