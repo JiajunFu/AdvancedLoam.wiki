@@ -1,5 +1,5 @@
 This is the wiki of Advanced LOAM
-
+[参考论文](https://github.com/JiajunFu/AdvancedLoam/wiki/%E5%8F%82%E8%80%83%E8%AE%BA%E6%96%87)
 思路：设计出一种模块化的结构，最大程度实现代码复用和多方案切换
 创新点：动态物体检测融合了语义信息
 # 程序框架
